@@ -1,0 +1,37 @@
+site_name: Agentic Stock Trader Advisor Docs
+site_description: Setup, runbook, architecture, and implementation guides for the Agentic Stock Trader Advisor project.
+site_url: https://example.com/agentic-stock-trader-advisor
+repo_name: Agentic_Stock_Trader_Advisor
+repo_url: https://example.com/Agentic_Stock_Trader_Advisor
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Setup Guide: GETTING_STARTED.md
+      - Run and Test Guide: RUN_AND_TEST.md
+      - Deploy Docs Website: DEPLOY_DOCS_WEBSITE.md
+  - Codebase Guide: CODEBASE_GUIDE.md
+  - Existing Design Docs:
+      - Architecture: ARCHITECTURE.md
+      - Agent Components: AGENT_COMPONENTS.md
+      - Strategy and Risk: STRATEGY_AND_RISK.md
+      - Operations: OPERATIONS.md
+      - Event Memory: EVENT_MEMORY.md
+      - IBKR Integration: IBKR_INTEGRATION.md
+      - Evaluation: EVALUATION.md
+      - Implementation Master Plan: IMPLEMENTATION_MASTER_PLAN.md
